@@ -1,5 +1,5 @@
 homepage: "https://taggor.dev/"
 documentation: "https://taggor.dev/docs/platforms/google-tag-manager/"
 versions:
-  - sha: 0000000000000000000000000000000000000000
+  - sha: 885965c4af4457586ee897002db112eeb780e15e
     changeNotes: Initial release.

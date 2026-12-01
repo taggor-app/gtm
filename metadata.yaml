@@ -1,0 +1,5 @@
+homepage: "https://taggor.dev/"
+documentation: "https://taggor.dev/docs/platforms/google-tag-manager/"
+versions:
+  - sha: 0000000000000000000000000000000000000000
+    changeNotes: Initial release.
